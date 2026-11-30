@@ -18,6 +18,12 @@ non-sharing self-shipper (nightcord at 25:00 miku), doubles do not interact<br><
   - i don’t roleplay<br>
   - if i leave without saying anything, i disconnected
 </details>
+<details>
+  <summary>github status</summary>
+  - 🟢 = online<br>
+  - 🌙 = afk/away (whisper to interacf only)<br>
+  - ⚫️ = offline<br>
+</details>
 <img alt="Static Badge" src="https://img.shields.io/badge/guestbook / atabook.-756187"> https://corvidaewings.atabook.org
   
 
