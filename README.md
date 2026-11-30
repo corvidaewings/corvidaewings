@@ -16,7 +16,8 @@ non-sharing self-shipper (nightcord at 25:00 miku), doubles do not interact<br><
   - friend requests okay, but only if we’ve interacted before (literally just one word is fine lmao, i just don’t want friend requests from complete strangers)<br>
   - if my github profile doesn’t specify where on the server i am, i’m wandering around the server<br>
   - i don’t roleplay<br>
-  - if i leave without saying anything, i disconnected
+  - if i leave without saying anything, i disconnected<br>
+  - i play on mobile, if i boop something, stand up randomly, or take a while to boop back, that’s why
 </details>
 <details>
   <summary>github status</summary>
