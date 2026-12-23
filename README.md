@@ -13,8 +13,6 @@ non-sharing self-shipper (nightcord at 25:00 miku), doubles do not interact<br><
   - always interact<br>
   - if my status is away (moon icon), whisper to interact only<br>
   - don’t copy any of my ponies<br>
-  - friend requests okay, but only if we’ve interacted before (literally just one word is fine lmao, i just don’t want friend requests from complete strangers)<br>
-  - if my github profile doesn’t specify where on the server i am, i’m wandering around the server<br>
   - i don’t roleplay<br>
   - if i leave without saying anything, i disconnected<br>
   - i play on mobile, if i boop something, stand up randomly, or take a while to boop back, that’s why
@@ -25,6 +23,13 @@ non-sharing self-shipper (nightcord at 25:00 miku), doubles do not interact<br><
   - 🌙 = afk/away (whisper to interacf only)<br>
   - ⚫️ = offline<br>
 </details>
+  <details>
+    <summary>boundaries</summary>
+    - ddlc death/suicide jokes = blocked<br>
+    - sayori hanging jokes = blocked<br>
+    - yuri pen jokes = blocked<br>
+    - friend requests okay, but only if we’ve interacted before (literally just one word is fine lmao, i just don’t want friend requests from complete strangers)<br>
+  </details>
 <img alt="Static Badge" src="https://img.shields.io/badge/guestbook / atabook.-756187"> https://corvidaewings.atabook.org
   
 
